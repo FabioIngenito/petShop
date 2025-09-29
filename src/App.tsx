@@ -1,15 +1,13 @@
-import logo from "./assets/react.svg";
 import "./App.css";
+import Home from "./paginas/home";
+import Sobre from "./paginas/Sobre";
+
 function App() {
   return (
-    <div className="App">
-      {" "}
-      <header className="App-header">
-        {" "}
-        <img src={logo} className="App-logo" alt="logo" />{" "}
-        <h1> Hello World! </h1>{" "}
-      </header>{" "}
-    </div>
+    <>
+      <Home />
+      <Sobre />
+    </>
   );
 }
 export default App;
