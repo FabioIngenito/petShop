@@ -1,12 +1,14 @@
+import "../assets/css/base/base.css";
+
 const Home = () => {
   return (
     <main>
       {" "}
-      <div>
+      <div className="container">
         {" "}
-        <h2>Pet notícias</h2>{" "}
+        <h2 className="titulo-pagina">Pet notícias</h2>{" "}
       </div>{" "}
-      <section>
+      <section className="container flex flex--centro">
         {" "}
         <article>
           {" "}
